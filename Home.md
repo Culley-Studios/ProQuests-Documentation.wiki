@@ -4,8 +4,8 @@ Welcome to the ProQuests developer wiki. If you are looking for help on setting 
 
 # Errors/Suggestions
 If you have an error or a suggestion to offer open an issue detailing your error/suggestion. Click on the respected link for important guidelines to be followed or your issue may be closed without any notice or response.
-* ###Errors Guidelines
-* ###Suggestions Guidelines
+* **Errors Guidelines**
+* **Suggestions Guidelines**
 
 # API
 The various methods which can be utilized to pull/push vital information whether it be individual player data or registering custom built quest expansions.
