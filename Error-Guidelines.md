@@ -1,3 +1,4 @@
+* You **MUST** provide a link to your Spigot account
 * You **MUST** be using the latest plugin version.
 * You **MUST** include your Spigot version (If you're using Spigot alternatives such as PaperSpigot, Sponge etc. you _may not_ receive support depending on the error.) 
 * You **MUST** include a link to your log from **A MARKUP WEBSITE** such as pastebin. (Links to download your log **WILL NOT** be accepted!)
