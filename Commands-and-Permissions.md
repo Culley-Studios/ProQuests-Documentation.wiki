@@ -1,4 +1,3 @@
-# Commands
 **<> = Required value, [] = Optional value**
 
 **Main command:** /proquests
