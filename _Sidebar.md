@@ -5,6 +5,9 @@
 * [Team Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Team-Types)
 * [Time Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Time-Types)
 
+### **Quests**
+* [Quest Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Quest-Types)
+
 ### **Errors/Suggestions**
 * [Error Guidelines](https://github.com/JCulley/ProQuests-Documentaion/wiki/Error-Guidelines)
 * [Suggestion Guidelines](https://github.com/JCulley/ProQuests-Documentaion/wiki/Suggestion-Guidelines)
