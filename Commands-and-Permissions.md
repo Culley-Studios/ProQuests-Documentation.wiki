@@ -6,20 +6,37 @@
 
 ## Player Commands
 * **/proquests help** - proquests.help
-* **/proquests menu** - proquests.menu
-* **/proquests start** - proquests.start
-* **/proquests join** - proquests.join
-* **/proquests kick** - proquests.kick
-* **/proquests invite** - proquests.invite
-* **/proquests progress** - proquests.progress
 * **/proquests points** - proquests.points
+* **/proquests menu** - proquests.menu
+* **/proquests menu <identifier>** - proquests.menu.open.<identifier>
+* **/proquests start <identifier>** - proquests.start.<identifier>
+* **/proquests join <player> <identifier>** - proquests.join.<identifier>
+* **/proquests invite <player> <identifier>** - proquests.invite.<identifier>
+* **/proquests kick <player> <identifier>** - proquests.kick.<identifier>
+* **/proquests progress <identifier>** - proquests.progress.<identifier>
+* **/proquests cancel <identifier>** - proquests.cancel.<identifier>
 * **/proquests leaderboard** - proquests.leaderboard
+* **/proquests leaderboard <type>** - proquests.leaderboard
 
 ## Administrative Commands:
-* **/proquests quest create <identifier>** - proquests.quest.create
-* **/proquests menu create <identifier>** - proquests.menu.create
-* **/proquests npc create <identifier>** - proquests.npc.create
-* **/proquests update** - proquests.update
+* **/proquests reload** - proquests.reload
+* **/proquests create <identifier>** - proquests.quest.create
+* **/proquests delete <identifier>** - proquests.quest.delete
+* **/proquests edit <identifier>** - proquests.quest.edit
+* **/proquests list <type>** - proquests.quest.list
+* **/proquests multiplier <amount>** - proquests.multiplier.set
+* **/proquests update leaderboard** - proquests.update.leaderboard
+* **/proquests update week** - proquests.update.week
+* **/proquests update month** - proquests.update.month
 * **/proquests reset all** - proquests.reset.all
-* **/proquests player** - proquests.player
+* **/proquests menu create <identifier>** - proquests.menu.create
+* **/proquests menu delete <identifier>** - proquests.menu.delete
+* **/proquests menu edit <identifier>** - proquests.menu.edit
+* **/proquests npc create <identifier>** - proquests.npc.create
+* **/proquests npc delete <identifier>** - proquests.npc.delete
+* **/proquests npc edit <identifier>** - proquests.npc.edit
+* **/proquests player delete <player>** - proquests.player.delete
+* **/proquests player info <player>** - proquests.player.info
+* **/proquests player multiplier <player> <amount>** - proquests.multiplier.set
+* **/proquests player points <player> add <amount>** - proquests.points.add
 * **/proquests totalquest** - proquests.totalquest
