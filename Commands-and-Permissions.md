@@ -39,4 +39,12 @@
 * **/proquests player info <player>** - proquests.player.info
 * **/proquests player multiplier <player> <amount>** - proquests.multiplier.set
 * **/proquests player points <player> add <amount>** - proquests.points.add
-* **/proquests totalquest** - proquests.totalquest
+* **/proquests player points <player> subtract <amount>** - proquests.points.subtract
+* **/proquests player quest <player> start <identifier>** - proquests.admin.start
+* **/proquests player quest <player> cancel <identifier>** - proquests.admin.cancel
+* **/proquests player totalquest <player> add <identifier> <amount>** - proquests.totalquest.add
+* **/proquests player totalquest <player> set <identifier> <amount>** - proquests.totalquest.set
+
+# Other Permissions
+* **proquests.active.<amount>** - The amount of quests a player can have active
+* **proquests.tab.complete** - Allows tab completion of commands
