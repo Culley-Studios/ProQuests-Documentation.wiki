@@ -26,3 +26,12 @@
 * **GANGS_PLUS_PLAYER_KILLS** - Player Gangs+ kills
 * **GANGS_PLUS_PLAYER_ASSISTS** - Player Gangs+ assists
 * **EZ_BLOCKS_BROKEN** - Players EZBlocks broken blocks
+
+## Statistic Balance Type
+Statistic balance types allow you to specify specific Minecraft based statistic stats that are required to begin quests such as jumps. A list of valid statistics can be found in the link found in the general section at the top.
+
+- PLAYER_STATISTIC;{amount};{statistic type}
+
+The type itself works rather similarly to the placeholder type, however instead of a placeholder you specify a statistic type. Below is an example that would require the players jump stat to be above 500.
+
+- PLAYER_STATISTIC;500;JUMP
