@@ -6,7 +6,7 @@
 * [Time Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Time-Types)
 
 ### **Quests**
-* [Quest Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Quest-Types)
+* [Internal Quest Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Internal-Quest-Types)
 
 ### **Errors/Suggestions**
 * [Error Guidelines](https://github.com/JCulley/ProQuests-Documentaion/wiki/Error-Guidelines)
