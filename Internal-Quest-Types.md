@@ -18,7 +18,7 @@
 * **MOB_QUEST** - Requires a set amount of mobs to be killed
 * **OBTAIN_QUEST** - Requires a specific set of items to be obtained
 * **PERMISSION_QUEST** - Requires a specific set of permissions
-* **PLACEHOLDER_QUEST** - Requires a specific total to be reached for a numeric placeholder value
+* **PLACEHOLDER_QUEST** - Requires a total to be reached for a numeric placeholder value
 * **PLACE_QUEST** - Requires a set amount of blocks to be placed
 * **SHEAR_QUEST** - Requires a set amount of sheep to be sheared
 * **STAGE_QUEST** - Requires a specific set of ordered quests to be completed
