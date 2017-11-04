@@ -8,6 +8,12 @@
 ### **Quests**
 * [Internal Quest Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Internal-Quest-Types)
 
+### **Menus**
+* [N/A](https://github.com/JCulley/ProQuests-Documentaion/wiki/Internal-Quest-Types)
+
+### **NPCS**
+* [N/A](https://github.com/JCulley/ProQuests-Documentaion/wiki/Internal-Quest-Types)
+
 ### **Errors/Suggestions**
 * [Error Guidelines](https://github.com/JCulley/ProQuests-Documentaion/wiki/Error-Guidelines)
 * [Suggestion Guidelines](https://github.com/JCulley/ProQuests-Documentaion/wiki/Suggestion-Guidelines)
