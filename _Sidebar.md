@@ -1,4 +1,4 @@
-### [**Home**](https://github.com/JCulley/ProQuests-Documentaion/wiki)
+## [**Home**](https://github.com/JCulley/ProQuests-Documentaion/wiki)
 
 ### **Configuration**
 * [Balance Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Balance-Types)
