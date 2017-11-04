@@ -1,4 +1,3 @@
-## Balance & Cost Types:
 * **PLAYER_EXP** - Players EXP
 * **PLAYER_LEVEL** - Players level
 * **PLAYER_FOOD_LEVEL** - Players food level
