@@ -49,3 +49,26 @@
 ***
 
 * **BATTLE_LEVELS_DEATH_QUEST** - Requires a set amount of deaths to be reached
+* **BATTLE_LEVELS_KDR_QUEST** - Requires a set KDR score to be reached
+* **BATTLE_LEVELS_KILL_QUEST** - Requires a set amount of kills
+* **BATTLE_LEVELS_KILLSTREAK_QUEST** - Requires a set kill streak to be reached
+* **BATTLE_LEVELS_LEVEL_QUEST** - Requires a set level to be reached
+* **BATTLE_LEVELS_SCORE_QUEST** - Requires a set score to be reached
+
+### [Buycraft](https://www.spigotmc.org/resources/buycraft.336/)
+
+***
+
+* **BUYCRAFT_DONATION_QUEST** - Requires a set total value of purchases to be reached
+
+### [ChatReaction](https://www.spigotmc.org/resources/chatreaction.3748/)
+
+***
+
+* **CHAT_REACTION_QUEST** - Requires a set amount of wins to be achieved
+
+### [CrateKeys](https://www.spigotmc.org/resources/cratekeys.1040/)
+
+***
+
+* **CRATE_KEYS_OPEN_QUEST** - Requires a set amount of crates to be opened
