@@ -31,3 +31,21 @@
 * **AUCTIONS_BID_QUEST** - Requires a set amount auction bids
 * **AUCTIONS_START_QUEST** - Requires a set amount of auctions to be started
 * **AUCTIONS_WIN_QUEST** - Requires a set amount of auctions to be won
+
+### [Autorank](https://www.spigotmc.org/resources/autorank.3239/)
+
+***
+
+* **AUTORANK_QUEST** - Requires a specific rank to be reached
+
+### [AutoSell](https://www.spigotmc.org/resources/autosell.2157/)
+
+***
+
+* **AUTOSELL_SELL_QUEST** - Requires a set amount to be earned from selling
+
+### [Battle Levels](https://www.spigotmc.org/resources/battlelevels.2218/)
+
+***
+
+* **BATTLE_LEVELS_DEATH_QUEST** - Requires a set amount of deaths to be reached
