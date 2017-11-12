@@ -32,26 +32,47 @@
 * **%quest_min_players%** - the minimum amount of players for the quest
 * **%quest_max_players%** - the maximum amount of players for the quest
 * **%quest_team_type%** - the team type for the quest
-* %quest_repeatable% - true or false if it can be repeated
-* %quest_completed% - true or false if it has been completed
-* %quest_date_started% - the date the quest was started
-* %quest_date_ended% - the date the quest ended
-* %quest_date_completed% - the date the quest was completed
-* %quest_date_repeat% - the date the quest can be repeated
-* %quest_required_quests% - comma separated required quests
-* %quest_allowed_worlds% - comma separated allowed worlds
-* %quest_total% - total required to complete the quest*
-* %quest_total_formatted% - total required to complete the quest formatted*
-* %quest_total_<identifier>% - specific total of a required factor*
-* %quest_progress% - current progress in the quest*
-* %quest_progress_formatted% - current progress in the quest formatted*
-* %quest_progress_<identifier>% - specific progress of a required factor*
-* %quest_progress_bar% - a progress bar of your quest completion*
+* **%quest_repeatable%** - true or false if it can be repeated
+* **%quest_completed%** - true or false if it has been completed
+* **%quest_cancelable%** - true or false if it can be canceled
+* **%quest_command_start%** - true or false if it can be started via command
+* **%quest_command_join%** - true or false if it can be joined via command
+* **%quest_check_all%** - true or false if it checks all players for requirements
+* **%quest_cancel_after_timer%** - true or false if it cancels after the duration
+* **%quest_editable%** - true or false if it can be edited
+* **%quest_disabled%** - true or false if it is disabled
+* **%quest_join_active%** - true or false if it can be joined while active
+* **%quest_require_invite%** - true or false if it requires an invitation
+* **%quest_date_start%** - the date the quest was started
+* **%quest_date_end%** - the date the quest ended
+* **%quest_date_complete%** - the date the quest was completed
+* **%quest_date_repeat%** - the date the quest can be repeated
+* **%quest_required_quests%** - comma separated required quests
+* **%quest_blacklisted_quests%** - comma separated blacklisted quests
+* **%quest_allowed_worlds%** - comma separated allowed worlds
+* **%quest_blacklisted_worlds%** - comma separated blacklisted worlds
+* **%quest_allowed_regions%** - comma separated allowed regions
+* **%quest_blacklisted_regions%** - comma separated blacklisted regions
+* **%quest_complete_permissions%** - comma separated complete permissions
+* **%quest_start_actions%** - comma separated start actions
+* **%quest_progress_actions%** - comma separated progress actions
+* **%quest_return_actions%** - comma separated return actions
+* **%quest_invite_actions%** - comma separated invite actions
+* **%quest_kick_actions%** - comma separated kick actions
+* **%quest_cancel_actions%** - comma separated cancel actions
+* **%quest_complete_actions%** - comma separated complete actions
+* **%quest_total%** - total required to complete the quest*
+* **%quest_total_formatted%** - total required to complete the quest formatted*
+* **%quest_total_<identifier>%** - specific total of a required factor*
+* **%quest_progress%** - current progress in the quest*
+* **%quest_progress_formatted%** - current progress in the quest formatted*
+* **%quest_progress_<identifier>%** - specific progress of a required factor*
+* **%quest_progress_bar%** - a progress bar of your quest completion*
 
 ## Other Placeholders:
-* %server_motd% - message of the day
-* %server_maxplayers% - player maximum limit
-* %server_playercount% - amount of online players
-* %global_multiplier% - global points multiplier
+* **%server_motd%** - message of the day
+* **%server_maxplayers%** - player maximum limit
+* **%server_playercount%** - amount of online players
+* **%global_multiplier%** - global points multiplier
 
 * Limited to certain quests
