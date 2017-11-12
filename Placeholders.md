@@ -75,4 +75,4 @@
 * **%server_playercount%** - amount of online players
 * **%global_multiplier%** - global points multiplier
 
-* Limited to certain quests
+Limited to certain quests*
