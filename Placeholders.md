@@ -1,3 +1,5 @@
+These placeholders can be used throughout the plugin. Some of which are limited to their use for example quest placeholder can only be used for messages, or menus which relate to a quest. These placeholders can be used in messages, menus, actions etc.
+
 ## Player Placeholders:
 * **%player%** - players name
 * **%player_displayname%** - players display name
