@@ -17,6 +17,7 @@
 
 ### **Placeholders**
 * [Placeholders](https://github.com/JCulley/ProQuests-Documentaion/wiki/Placeholders)
+* [PlaceholderAPI Placeholders](https://github.com/JCulley/ProQuests-Documentaion/wiki/PlaceholderAPI-Placeholders)
 
 ### **Errors/Suggestions**
 * [Error Guidelines](https://github.com/JCulley/ProQuests-Documentaion/wiki/Error-Guidelines)
