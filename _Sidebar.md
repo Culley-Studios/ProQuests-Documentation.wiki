@@ -15,6 +15,9 @@
 ### **NPCS**
 * [N/A](https://github.com/JCulley/ProQuests-Documentaion/wiki/Internal-Quest-Types)
 
+### **Placeholders**
+* [Placeholders](https://github.com/JCulley/ProQuests-Documentaion/wiki/Placeholders)
+
 ### **Errors/Suggestions**
 * [Error Guidelines](https://github.com/JCulley/ProQuests-Documentaion/wiki/Error-Guidelines)
 * [Suggestion Guidelines](https://github.com/JCulley/ProQuests-Documentaion/wiki/Suggestion-Guidelines)
