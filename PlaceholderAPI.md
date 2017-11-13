@@ -1,5 +1,6 @@
 These are the placeholders which are registered within PlaceholderAPI natively and can be used in any additional plugin which supports these placeholders. As of the 2.0 it is no longer required for you to install the expansion as it is already built in.
 
+* **%proquests_global_multiplier%** - global points multiplier
 * **%proquests_player_multiplier%** - players points multiplier
 * **%proquests_weekly_points%** - players monthly points
 * **%proquests_monthly_points%** - players monthly points
