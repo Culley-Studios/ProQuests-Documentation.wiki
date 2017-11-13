@@ -18,7 +18,7 @@
 ### **Placeholders**
 * [Placeholders](https://github.com/JCulley/ProQuests-Documentaion/wiki/Placeholders)
 * [PlaceholderAPI](https://github.com/JCulley/ProQuests-Documentaion/wiki/PlaceholderAPI)
-* [MVdW Placeholder API](https://github.com/JCulley/ProQuests-Documentaion/wiki/MVdW-Placeholder-API)
+* [MVdW Placeholders](https://github.com/JCulley/ProQuests-Documentaion/wiki/MVdW-Placeholders)
 
 ### **Errors/Suggestions**
 * [Error Guidelines](https://github.com/JCulley/ProQuests-Documentaion/wiki/Error-Guidelines)
