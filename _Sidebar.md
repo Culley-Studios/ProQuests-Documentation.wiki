@@ -1,5 +1,13 @@
 ## [**Home**](https://github.com/JCulley/ProQuests-Documentaion/wiki)
 
+### **General**
+* [Dye Colors]
+* [Entities]
+* [Materials]
+* [Potion Types]
+* [Sounds]
+* [Statistics]
+
 ### **Configuration**
 * [Balance Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Balance-Types)
 * [General Attributes](https://github.com/JCulley/ProQuests-Documentaion/wiki/General-Attributes)
