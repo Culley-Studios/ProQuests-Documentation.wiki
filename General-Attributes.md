@@ -1,3 +1,4 @@
+Any quest you make can have the following general attributes:  
 * type: BREAK_QUEST //The specific quest type
 * duration: <int> //The time the player has to complete it
 * repeat_delay: <int> //The duration before the quest can be repeated
