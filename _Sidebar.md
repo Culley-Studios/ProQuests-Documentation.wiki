@@ -1,12 +1,12 @@
 ## [**Home**](https://github.com/JCulley/ProQuests-Documentaion/wiki)
 
 ### **General**
-* [Dye Colors]
-* [Entities]
-* [Materials]
-* [Potion Types]
-* [Sounds]
-* [Statistics]
+* [Dye Colors](https://github.com/JCulley/ProQuests-Documentaion/wiki/Dye-Colors)
+* [Entities](https://github.com/JCulley/ProQuests-Documentaion/wiki/Entities)
+* [Materials](https://github.com/JCulley/ProQuests-Documentaion/wiki/Materials)
+* [Potion Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Potion-Types)
+* [Sounds](https://github.com/JCulley/ProQuests-Documentaion/wiki/Sounds)
+* [Statistics](https://github.com/JCulley/ProQuests-Documentaion/wiki/Statistics)
 
 ### **Configuration**
 * [Balance Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Balance-Types)
