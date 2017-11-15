@@ -23,10 +23,10 @@
 * cancel_actions: [] //A list of actions to be executed upon canceling the quest
 * complete_actions: [] //A list of actions to be executed upon completion
 
-in_hand: //An item the player must have in their hand to contribute to the quest
-  material: <material> //The material of the item
-  data: <int> //The data value of the item
-  name: <string> //The name of the item
-  effects: [] //Specific potion effects of the item (Format: <PotionType>;<Amplifier>;<Duration>
-  lore: [] //The lore of the item
-  enchants: [] //The enchants of the item (Format: <Enchant>;<Level>)
+    in_hand: //An item the player must have in their hand to contribute to the quest
+      material: <material> //The material of the item
+      data: <int> //The data value of the item
+      name: <string> //The name of the item
+      effects: [] //Specific potion effects of the item (Format: <PotionType>;<Amplifier>;<Duration>
+      lore: [] //The lore of the item
+      enchants: [] //The enchants of the item (Format: <Enchant>;<Level>)
