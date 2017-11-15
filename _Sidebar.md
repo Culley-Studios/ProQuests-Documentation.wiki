@@ -2,6 +2,7 @@
 
 ### **Configuration**
 * [Balance Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Balance-Types)
+* [General Attributes](https://github.com/JCulley/ProQuests-Documentaion/wiki/General-Attributes)
 * [Team Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Team-Types)
 * [Time Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Time-Types)
 
