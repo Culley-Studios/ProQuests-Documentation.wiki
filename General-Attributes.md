@@ -13,7 +13,7 @@ Any quest you make can have the following general attributes:
 * **start_cost: []** - A list of required costs to start the quest
 * **complete_balance: []** - A list of required balances to complete the quest
 * **complete_cost: []** - A list of required costs to complete the quest
-* **complete_permissions: - A list of permissions required to complete the quest
+* **complete_permissions:** - A list of permissions required to complete the quest
 * **required_quests: []** - A list of required quests before this can be started
 * **blacklisted_quests: []** - A list of quests which cannot be active when starting
 * **allowed_worlds: []** - A list of allowed worlds for progressing in the quest
