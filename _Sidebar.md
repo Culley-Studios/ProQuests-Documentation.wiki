@@ -1,6 +1,7 @@
 ## [**Home**](https://github.com/JCulley/ProQuests-Documentaion/wiki)
 
 ### **Configuration**
+* [Actions](https://github.com/JCulley/ProQuests-Documentaion/wiki/Actions)
 * [Balance Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Balance-Types)
 * [Team Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Team-Types)
 * [Time Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Time-Types)
