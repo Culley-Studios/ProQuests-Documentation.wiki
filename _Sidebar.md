@@ -1,5 +1,8 @@
 ## [**Home**](https://github.com/JCulley/ProQuests-Documentaion/wiki)
 
+### **General**
+* [Commands & Permissions](https://github.com/JCulley/ProQuests-Documentaion/wiki/Commands-And-Permissions)
+
 ### **Configuration**
 * [Actions](https://github.com/JCulley/ProQuests-Documentaion/wiki/Actions)
 * [Balance Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Balance-Types)
