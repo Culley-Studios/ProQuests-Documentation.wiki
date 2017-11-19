@@ -48,3 +48,5 @@
 # Other Permissions
 * **proquests.active.{amount}** - The amount of quests a player can have active
 * **proquests.tab.complete** - Allows tab completion of commands
+* **proquests.quest.autostart** - Allows for auto starting quests on login
+* **proquests.quest.autostart.{identifier}** - The specific quest it will attempt to auto start
