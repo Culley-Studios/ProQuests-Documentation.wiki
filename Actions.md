@@ -1,3 +1,5 @@
+**{} = Required value
+
 Actions are functions that can be run after certain conditions are met, they can be commands, items, sounds, etc. There is an extensive list of actions that can be performed.
 
 ## Actions
