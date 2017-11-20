@@ -8,6 +8,7 @@
 * [Balance Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Balance-Types)
 * [Team Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Team-Types)
 * [Time Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Time-Types)
+* [config.yml](https://github.com/JCulley/ProQuests-Documentaion/wiki/config.yml)
 
 ### **Quests**
 * [Internal Quest Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Internal-Quest-Types)
