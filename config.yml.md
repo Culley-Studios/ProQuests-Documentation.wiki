@@ -82,7 +82,7 @@ The settings to be used for the progress bar placeholders which can be used thro
 
 ## Confirmation Menus
 
-For specific options throughout the plugin there is the added option to define whether or not you must confirm your selection through a confirmation menu. By setting any of the following to true, it will require that you complete the confirmation for the specific task.
+For specific options throughout the plugin there is the added option to define whether or not you must confirm your selection through a confirmation menu. By setting any of the following to true, it will require that you complete the confirmation for the specific function.
 
     confirmation_menus:
       cancel_creation: true
