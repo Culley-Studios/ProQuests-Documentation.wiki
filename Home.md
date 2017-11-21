@@ -1,4 +1,4 @@
-![](http://i.imgur.com/1OANJQW.png)
+![](https://imgur.com/LjKIPuz.png)
 
 Welcome to the ProQuests developer wiki. If you are looking for help on setting up the plugin rather than creating your own custom additions then you'll want to check out the plugin wiki [https://www.spigotmc.org/wiki/proquests/](https://www.spigotmc.org/wiki/proquests/). Here you'll find all of the various events built in and also the framework that can be used for creating your own custom quests where you decide how a player progresses.
 
