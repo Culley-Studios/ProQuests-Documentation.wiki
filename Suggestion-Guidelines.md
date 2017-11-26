@@ -4,7 +4,7 @@
 * Please provide as much information as possible regarding your suggestion. This includes but is not limited to images, screenshots, or links to other examples which provide a better understanding. (**DO NOT** provide any download links to related material or your issue will be removed)
 
 ## How Do You Add A Label?
-Located at the right site of the page when opening a new issue you will notice a number of different options as can be seen below. Select the label settings cog to add a label.
+Located at the right site of the page when opening a new issue you will notice a number of different options as can be seen below. Select the labels settings cog to add a label.
 
 ![](https://imgur.com/5I4gFQB.png)
 
