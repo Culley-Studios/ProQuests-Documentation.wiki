@@ -9,12 +9,12 @@
 * **/proquests points** - proquests.points
 * **/proquests menu** - proquests.menu
 * **/proquests menu {identifier}** - proquests.menu.open.{identifier}
-* **/proquests start {identifier}** - proquests.start.{identifier}
-* **/proquests join {player} {identifier}** - proquests.join.{identifier}
-* **/proquests invite {player} {identifier}** - proquests.invite.{identifier}
-* **/proquests kick {player} {identifier}** - proquests.kick.{identifier}
-* **/proquests progress {identifier}** - proquests.progress.{identifier}
-* **/proquests cancel {identifier}** - proquests.cancel.{identifier}
+* **/proquests start {identifier}** - proquests.quest.start.{identifier}
+* **/proquests join {player} {identifier}** - proquests.quest.join.{identifier}
+* **/proquests invite {player} {identifier}** - proquests.quest.invite.{identifier}
+* **/proquests kick {player} {identifier}** - proquests.quest.kick.{identifier}
+* **/proquests progress {identifier}** - proquests.quest.progress.{identifier}
+* **/proquests cancel {identifier}** - proquests.quest.cancel.{identifier}
 * **/proquests leaderboard** - proquests.leaderboard
 * **/proquests leaderboard {type}** - proquests.leaderboard
 
