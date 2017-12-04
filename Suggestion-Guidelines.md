@@ -8,4 +8,6 @@ Located at the right site of the page when opening a new issue you will notice a
 
 ![](https://imgur.com/5I4gFQB.png)
 
+**IF YOU OPEN MORE THAN 1 ISSUE EVERY 24 HOURS YOU WILL BE BLOCKED FROM INTERACTING WITH THIS REPOSITORY**
+
 **If you acknowledge these guidelines [_CLICK HERE!_](https://github.com/JCulley/ProQuests-Documentaion/issues/new) to open a new issue.**
