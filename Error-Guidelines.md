@@ -1,3 +1,5 @@
+**IF YOU OPEN MORE THAN 1 ISSUE EVERY 24 HOURS YOU WILL BE BLOCKED FROM INTERACTING WITH THIS REPOSITORY**
+
 * You **MUST** provide a link to your Spigot account
 * You **MUST** be using the latest plugin version.
 * You **MUST** include your Spigot version (If you're using Spigot alternatives such as PaperSpigot, Sponge etc. you _may not_ receive support depending on the error.) 
