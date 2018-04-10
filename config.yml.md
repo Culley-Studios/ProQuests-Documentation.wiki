@@ -10,6 +10,7 @@ The general settings which will be used throughout the plugin.
       use_tab_complete: true
       use_multipliers: true
       global_multiplier: 1.0
+      op_global_perms: false
 
 * **server_identifier** - The unique string identifier used for the server. This is critically important if you are syncing data with one database over multiple servers.
 * **use_folders** - A boolean value defining whether or not to use the folder based system for Quests, Menus, NPCs, and more. If set to false all of these will be grouped in one universal file.
@@ -18,6 +19,7 @@ The general settings which will be used throughout the plugin.
 * **use_tab_complete** - A toggle which either enables (true) or disables (false) tab completing commands throughout the plugin. If this is set to true you will also need the tab complete permission (proquests.tab.complete) to have the ability to use this feature.
 * **use_multipliers** - A boolean value determining if you want to use the built in multiplier system for quest points. This needs to be set to true if you plan on using personal or global multipliers.
 * **global_multiplier** - A double value defining the global multiplier which all players will receive when they are awarded any quest points. If the player has a personal multiplier it will be added on top of the existing one (ex. Personal = 1.5, Global = 0.75 the total multiplier would be 2.25).
+* **op_global_perms** - A boolean value determining whether or not players with the OP status will have permissions for every ProQuests permission (will even override negate nodes).
 
 ## Database
 
