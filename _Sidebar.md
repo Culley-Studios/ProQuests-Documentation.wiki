@@ -17,6 +17,10 @@
 * [Internal Quest Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Internal-Quest-Types)
 * [External Quest Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/External-Quest-Types)
 
+### **Add-Ons**
+* [Packages]()
+* [Tournaments]()
+
 ### **Menus**
 * [N/A](https://github.com/JCulley/ProQuests-Documentaion/wiki/Internal-Quest-Types)
 
