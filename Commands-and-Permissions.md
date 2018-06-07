@@ -28,7 +28,7 @@
 * **/proquests update leaderboard** - proquests.update.leaderboard
 * **/proquests update week** - proquests.update.week
 * **/proquests update month** - proquests.update.month
-* **/proquests reset all** (can only be performed via console) - proquests.reset.all
+* **/proquests reset all** _**(console only)**_ - proquests.reset.all
 * **/proquests menu create {identifier}** - proquests.menu.create
 * **/proquests menu delete {identifier}** - proquests.menu.delete
 * **/proquests menu edit {identifier}** - proquests.menu.edit
