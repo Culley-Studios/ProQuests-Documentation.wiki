@@ -33,8 +33,8 @@
 * [MVdW Placeholders](https://github.com/JCulley/ProQuests-Documentaion/wiki/MVdW-Placeholders)
 
 ### **Issue Guidelines**
-* [Errors](https://github.com/JCulley/ProQuests-Documentaion/wiki/Error-Guidelines)
-* [Suggestions](https://github.com/JCulley/ProQuests-Documentaion/wiki/Suggestion-Guidelines)
+* [Errors Guidelines](https://github.com/JCulley/ProQuests-Documentaion/wiki/Error-Guidelines)
+* [Suggestion Guidelines](https://github.com/JCulley/ProQuests-Documentaion/wiki/Suggestion-Guidelines)
 * [Configuration Assistance](https://github.com/JCulley/ProQuests-Documentaion/wiki/Configuration-Assistance-Guidelines)
 
 ### **Developers**
