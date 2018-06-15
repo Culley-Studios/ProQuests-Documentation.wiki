@@ -1,4 +1,4 @@
-Configuration assistance **WILL NOT be provided by @JCulley** and will be provided by the community. It is still recommended you use the in-game editor as it will guide you through the process of creating new components.
+Configuration assistance **WILL NOT be provided by the author JCulley** and will be provided by the community. It is still recommended you use the in-game editor as it will guide you through the process of creating new components.
 
 * Please provide as much detail as possible so someone can try to help you with your issue
 
