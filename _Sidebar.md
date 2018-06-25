@@ -17,6 +17,7 @@
 * [locale.yml](https://github.com/JCulley/ProQuests-Documentaion/wiki/locale.yml)
 
 ### **Quests**
+* [Basic Quest Options](https://github.com/JCulley/ProQuests-Documentation/wiki/Basic-Quest-Options)
 * [Internal Quest Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Internal-Quest-Types)
 * [External Quest Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/External-Quest-Types)
 
