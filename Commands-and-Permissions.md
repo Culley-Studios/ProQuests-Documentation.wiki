@@ -4,6 +4,8 @@
 
 **Aliases:** [quest, quests, pquest, pquests, proquest]
 
+An important thing to note is that if you have "op_global_perms" set to true in the config.yml anyone who is assigned the operator status will have every ProQuests permission and it will override any negate nodes. [Click here to read more about the config.yml](https://github.com/JCulley/ProQuests-Documentation/wiki/config.yml)
+
 ## Player Commands
 * **/proquests help** - proquests.help
 * **/proquests points** - proquests.points
