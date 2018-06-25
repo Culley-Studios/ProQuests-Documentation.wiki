@@ -64,4 +64,4 @@ ProQuests is a unique plugin designed to give players objectives and reward them
 
   **lore: []** - The lore of the item
 
-  **enchants: []** - The enchants of the item (Format: <Enchant>;<Level>)
+  **enchants: []** - The enchants of the item (Format: \<Enchant\>;\<Level\>)
