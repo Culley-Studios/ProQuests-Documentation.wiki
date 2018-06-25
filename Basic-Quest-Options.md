@@ -4,21 +4,21 @@ ProQuests is a unique plugin designed to give players objectives and reward them
 
 **type: BREAK_QUEST** - The specific quest type
 
-**duration: <int>** - The time the player has to complete it
+**duration: \<int\>** - The time the player has to complete it
 
-**repeat_delay: <int>** - The duration before the quest can be repeated
+**repeat_delay: \<int\>** - The duration before the quest can be repeated
 
-**repeatable: <boolean>** - Whether or not players can repeat the quest
+**repeatable: \<boolean\>** - Whether or not players can repeat the quest
 
-**cancelable: <boolean>** - Whether or not players can cancel the quest
+**cancelable: \<boolean\>** - Whether or not players can cancel the quest
 
-**command_start: <boolean>** - Whether or not players can start the quest via command
+**command_start: \<boolean\>** - Whether or not players can start the quest via command
 
-**cancel_after_timer: <boolean>** - Whether or not to execute the end actions or complete actions when the timer ends
+**cancel_after_timer: \<boolean\>** - Whether or not to execute the end actions or complete actions when the timer ends
 
-**start_npc: <npc id>** - The NPC which the quest can be started from
+**start_npc: \<npc id\>** - The NPC which the quest can be started from
 
-**end_npc: <npc id>** - The NPC the player must return to, to complete the quest
+**end_npc: \<npc id\>** - The NPC the player must return to, to complete the quest
 
 **start_balance: []** - A list of required balances to start the quest
 
@@ -28,7 +28,7 @@ ProQuests is a unique plugin designed to give players objectives and reward them
 
 **complete_cost: []** - A list of required costs to complete the quest
 
-**complete_permissions:** - A list of permissions required to complete the quest
+**complete_permissions: []** - A list of permissions required to complete the quest
 
 **required_quests: []** - A list of required quests before this can be started
 
@@ -54,11 +54,11 @@ ProQuests is a unique plugin designed to give players objectives and reward them
 
 **in_hand:** - An item the player must have in their hand to contribute to the quest
 
-  **material: <material>** - The material of the item
+  **material: \<material\>** - The material of the item
 
-  **data: <int>** - The data value of the item
+  **data: \<int\>** - The data value of the item
 
-  **name: <string>** - The name of the item
+  **name: \<string\>** - The name of the item
 
   **effects: []** - Specific potion effects of the item (Format: <PotionType>;<Amplifier>;<Duration>
 
