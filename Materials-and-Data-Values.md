@@ -9,7 +9,7 @@ Below are some basic examples of required formats and the proper values to defin
 _\<Material\>;\<Data\>_ = WOOL;14
 
 **Andesite**
-_<Material>;<Data>_ = STONE;5
+_\<Material\>;\<Data\>_ = STONE;5
 
 **Stone (64 blocks)**
-_<Material>;<Data>;<Amount>_ = STONE;0;64
+_\<Material\>;\<Data\>;\<Amount\>_ = STONE;0;64
