@@ -1,0 +1,3 @@
+The locale file is where all plugin language configuration can be specified. Almost every single message within ProQuests can be modified making it easy to adapt it to new languages or simply to make any tweaks specific for your needs. Due to the size and nature the file is automatically updated with each new version if there are any additional strings which are missing from your current locale.yml.
+
+If you do change any value within this file as with every other configuration file you only need a plugin reload using **/proquests reload** to update the loaded values.
