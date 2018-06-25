@@ -6,10 +6,13 @@ In addition to materials you may also be required to specify a data value. Data 
 Below are some basic examples of required formats and the proper values to define a specific item/block.
 
 **Red Wool**
+
 _\<Material\>;\<Data\>_ = WOOL;14
 
 **Andesite**
+
 _\<Material\>;\<Data\>_ = STONE;5
 
 **Stone (64 blocks)**
+
 _\<Material\>;\<Data\>;\<Amount\>_ = STONE;0;64
