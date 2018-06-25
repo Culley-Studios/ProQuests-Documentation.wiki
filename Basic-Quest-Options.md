@@ -50,6 +50,7 @@ ProQuests is a unique plugin designed to give players objectives and reward them
 
 **complete_actions: []** - A list of actions to be executed upon completion
 
+***
 
 **in_hand:** - An item the player must have in their hand to contribute to the quest
 
