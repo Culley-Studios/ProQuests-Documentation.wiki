@@ -13,6 +13,7 @@
 ### **Files**
 * [config.yml](https://github.com/JCulley/ProQuests-Documentaion/wiki/config.yml)
 * [leaderboard.yml](https://github.com/JCulley/ProQuests-Documentaion/wiki/leaderboard.yml)
+* [locale.yml](https://github.com/JCulley/ProQuests-Documentaion/wiki/locale.yml)
 
 ### **Quests**
 * [Internal Quest Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Internal-Quest-Types)
