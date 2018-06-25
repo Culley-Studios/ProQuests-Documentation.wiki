@@ -2,7 +2,7 @@ ProQuests is a unique plugin designed to give players objectives and reward them
 
 ***
 
-type: BREAK_QUEST - The specific quest type
+**type: BREAK_QUEST** - The specific quest type
 
 **duration: <int>** - The time the player has to complete it
 
@@ -54,13 +54,8 @@ type: BREAK_QUEST - The specific quest type
 **in_hand:** - An item the player must have in their hand to contribute to the quest
 
   **material: <material>** - The material of the item
-
   **data: <int>** - The data value of the item
-
   **name: <string>** - The name of the item
-
   **effects: []** - Specific potion effects of the item (Format: <PotionType>;<Amplifier>;<Duration>
-
   **lore: []** - The lore of the item
-
   **enchants: []** - The enchants of the item (Format: <Enchant>;<Level>)
