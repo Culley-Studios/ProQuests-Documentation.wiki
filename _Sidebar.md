@@ -5,7 +5,7 @@
 
 ### **Configuration**
 * [Actions](https://github.com/JCulley/ProQuests-Documentaion/wiki/Actions)
-* [Materials and Data Values](https://github.com/JCulley/ProQuests-Documentation/wiki/Materials-and-Data-Values)
+* [Materials & Data Values](https://github.com/JCulley/ProQuests-Documentation/wiki/Materials-and-Data-Values)
 * [Balance Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Balance-Types)
 * [Team Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Team-Types)
 * [Time Types](https://github.com/JCulley/ProQuests-Documentaion/wiki/Time-Types)
