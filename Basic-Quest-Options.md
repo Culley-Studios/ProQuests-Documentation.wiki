@@ -1,6 +1,8 @@
 ProQuests is a unique plugin designed to give players objectives and reward them for completing them accordingly. There is a large list of quests within the plugin and it is always growing. If you have any suggestions for new quests (could hook into other plugins as well) be sure to open an issue with a description of the quest you want added while following the [suggestion guidelines](https://github.com/JCulley/ProQuests-Documentation/wiki/Suggestion-Guidelines).
 
-> type: BREAK_QUEST //The specific quest type
+***
+
+type: BREAK_QUEST //The specific quest type
 duration: <int> //The time the player has to complete it
 repeat_delay: <int> //The duration before the quest can be repeated
 repeatable: <boolean> //Whether or not players can repeat the quest
