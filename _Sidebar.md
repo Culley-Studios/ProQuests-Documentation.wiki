@@ -3,7 +3,7 @@
 ### **General**
 * [Commands & Permissions](https://github.com/JCulley/ProQuests-Documentaion/wiki/Commands-And-Permissions)
 * [Menus](https://github.com/JCulley/ProQuests-Documentaion/wiki/Commands-And-Permissions)
-* [NPCS](https://github.com/JCulley/ProQuests-Documentaion/wiki/Commands-And-Permissions)
+* [NPCs](https://github.com/JCulley/ProQuests-Documentaion/wiki/Commands-And-Permissions)
 
 ### **Configuration**
 * [Actions](https://github.com/JCulley/ProQuests-Documentaion/wiki/Actions)
