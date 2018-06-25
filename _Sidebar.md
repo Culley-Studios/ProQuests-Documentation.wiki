@@ -2,6 +2,8 @@
 
 ### **General**
 * [Commands & Permissions](https://github.com/JCulley/ProQuests-Documentaion/wiki/Commands-And-Permissions)
+* [Menus](https://github.com/JCulley/ProQuests-Documentaion/wiki/Commands-And-Permissions)
+* [NPCS](https://github.com/JCulley/ProQuests-Documentaion/wiki/Commands-And-Permissions)
 
 ### **Configuration**
 * [Actions](https://github.com/JCulley/ProQuests-Documentaion/wiki/Actions)
@@ -22,12 +24,6 @@
 ### **Add-Ons**
 * [Packages](https://github.com/JCulley/ProQuests-Documentaion/wiki/Packages-Add-On)
 * [Tournaments](https://github.com/JCulley/ProQuests-Documentaion/wiki/Tournaments-Add-On)
-
-### **Menus**
-* [N/A](https://github.com/JCulley/ProQuests-Documentaion/wiki/Internal-Quest-Types)
-
-### **NPCS**
-* [N/A](https://github.com/JCulley/ProQuests-Documentaion/wiki/Internal-Quest-Types)
 
 ### **Placeholders**
 * [Placeholders](https://github.com/JCulley/ProQuests-Documentaion/wiki/Placeholders)
