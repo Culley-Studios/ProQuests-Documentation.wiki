@@ -43,3 +43,18 @@ _Objects:_
 * **BukkitPlayer** - The player who the action is being executed for
 * **ProQuests** - The instance of the plugin
 * **Quest** - The quest object the action is being executed for
+
+## Example Configurations
+Below are some basic examples of required formats and the proper values to define an action.
+
+**Give a player $5000 using a Vault economy plugin**
+
+_[VaultGive] {amount}_ = '[VaultGive] 5000'
+
+**Send the player a title stating 'You did it!' with a 'Congrats' subtitle in red**
+
+_[Title] {title};{subtitle}_ = '[Title] &4You did it!;&4Congrats'
+
+**Have a 25% chance to give a player 64 diamonds**
+
+_[Chance=<percentage>][GiveItem] {material};{amount}_ = '[Chance=25][GiveItem] DIAMOND;64'
