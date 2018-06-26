@@ -1,3 +1,5 @@
+These are all of the quests which can be used right out of the box after installing ProQuests. In addition there are a ton of other quests which depend on other plugins referred to as "external quests". [Click here if you want to view the external quests](https://github.com/JCulley/ProQuests-Documentation/wiki/External-Quest-Type).
+
 * **BREAK_QUEST** - Requires a set amount of blocks to be broken
 * **BREED_QUEST** - Requires a set amount of animals to be bred
 * **BUCKET_FILL_QUEST** - Requires a set amount of buckets to be filled
