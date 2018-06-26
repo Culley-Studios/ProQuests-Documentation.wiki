@@ -74,7 +74,7 @@ ProQuests is a unique plugin designed to give players objectives and reward them
 
 **in_hand:** - An item the player must have in their hand to contribute to the quest
 
-  **material: \<[material](https://github.com/JCulley/ProQuests-Documentation/wiki/Materials-and-Data-Values)\>** - The material of the item
+    **material: \<[material](https://github.com/JCulley/ProQuests-Documentation/wiki/Materials-and-Data-Values)\>** - The material of the item
 
   **data: \<[data value](https://github.com/JCulley/ProQuests-Documentation/wiki/Materials-and-Data-Values)\>** - The data value of the item
 
