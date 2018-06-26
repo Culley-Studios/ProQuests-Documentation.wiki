@@ -2,53 +2,73 @@ ProQuests is a unique plugin designed to give players objectives and reward them
 
 ***
 
-**type: BREAK_QUEST** - The specific quest type
+**type: \<[quest type](https://github.com/JCulley/ProQuests-Documentation/wiki/Internal-Quest-Types)\>** - The specific quest type
 
-**duration: \<int\>** - The time the player has to complete it
+**duration: \<seconds\>** - The time the player has to complete it
 
-**repeat_delay: \<int\>** - The duration before the quest can be repeated
+**repeat_delay: \<seconds\>** - The duration before the quest can be repeated
 
-**repeatable: \<boolean\>** - Whether or not players can repeat the quest
+**author: \<uuid string\>** - The UUID of the player who created the quest (pre-populated if created in-game)
 
-**cancelable: \<boolean\>** - Whether or not players can cancel the quest
+**repeatable: \<true/false\>** - Whether or not players can repeat the quest
 
-**command_start: \<boolean\>** - Whether or not players can start the quest via command
+**cancelable: \<true/false\>** - Whether or not players can cancel the quest
 
-**cancel_after_timer: \<boolean\>** - Whether or not to execute the end actions or complete actions when the timer ends
+**command_start: \<true/false\>** - Whether or not players can start the quest via command
+
+**command_join: \<true/false\>** - Whether or not players can join the quest via command
+
+**check_all: \<true/false\>** - Whether or not checks need to be run for all players joining the quest or just the initial player(s)
+
+**cancel_after_timer: \<true/false\>** - Whether or not to execute the end actions or complete actions when the timer ends
+
+**editable: \<true/false\>** - Whether or not you want the plugin to be editable in game
+
+**disabled: \<true/false\>** - Whether or not you want the quest to be used or not
+
+**join_active: \<true/false\>** - Whether or not players can join quests that have already started
+
+**require_invite: \<true/false\>** - Whether or not players need to receive an invite before they can join a quest
 
 **start_npc: \<npc id\>** - The NPC which the quest can be started from
 
 **end_npc: \<npc id\>** - The NPC the player must return to, to complete the quest
 
-**start_balance: []** - A list of required balances to start the quest
+**start_balance: [<[balance type](https://github.com/JCulley/ProQuests-Documentation/wiki/Balance-Types)>]** - A list of required balances to start the quest
 
-**start_cost: []** - A list of required costs to start the quest
+**start_cost: [<[balance type](https://github.com/JCulley/ProQuests-Documentation/wiki/Balance-Types)>]** - A list of required costs to start the quest
 
-**complete_balance: []** - A list of required balances to complete the quest
+**complete_balance: [<[balance type](https://github.com/JCulley/ProQuests-Documentation/wiki/Balance-Types)>]** - A list of required balances to complete the quest
 
-**complete_cost: []** - A list of required costs to complete the quest
+**complete_cost: [<[balance type](https://github.com/JCulley/ProQuests-Documentation/wiki/Balance-Types)>]** - A list of required costs to complete the quest
 
-**complete_permissions: []** - A list of permissions required to complete the quest
+**required_quests: [<quest id>]** - A list of required quests before this can be started
 
-**required_quests: []** - A list of required quests before this can be started
+**blacklisted_quests: [<quest_id>]** - A list of quests which cannot be active when starting
 
-**blacklisted_quests: []** - A list of quests which cannot be active when starting
+**allowed_worlds: [<world name>]** - A list of allowed worlds for progressing in the quest
 
-**allowed_worlds: []** - A list of allowed worlds for progressing in the quest
+**blacklisted_worlds: [<world name>]** - A list of blacklisted worlds for progressing in the quest
 
-**blacklisted_worlds: []** - A list of blacklisted worlds for progressing in the quest
+**allowed_regions: [<region name>]** - A list of regions which progress can be made (requires [World Guard](https://dev.bukkit.org/projects/worldguard))
 
-**allowed_regions: []** - A list of regions which progress can be made (requires World Guard)
+**blacklisted_regions: [<region name>]** - A list of regions which progress cannot be made (requires [World Guard](https://dev.bukkit.org/projects/worldguard))
 
-**blacklisted_regions: []** - A list of regions which progress cannot be made (requires World Guard)
+**complete_permissions: [<permission>]** - A list of permissions required to complete the quest
 
-**start_actions: []** - A list of actions to be executed upon starting the quest
+**start_actions: [<[action](https://github.com/JCulley/ProQuests-Documentation/wiki/Actions)>]** - A list of actions to be executed upon starting the quest
 
-**progress_actions: []** - A list of actions to be executed when a player requests their progress
+**progress_actions: [<[action](https://github.com/JCulley/ProQuests-Documentation/wiki/Actions)>]** - A list of actions to be executed when a player requests their progress
 
-**cancel_actions: []** - A list of actions to be executed upon canceling the quest
+**return_actions: [<[action](https://github.com/JCulley/ProQuests-Documentation/wiki/Actions)>]** - A list of actions to be executed once a player has completed a quest and they are required to return to an end npc
 
-**complete_actions: []** - A list of actions to be executed upon completion
+**invite_actions: [<[action](https://github.com/JCulley/ProQuests-Documentation/wiki/Actions)>]** - A list of actions to be executed for a player who was invited to a quest
+
+**kick_actions: [<[action](https://github.com/JCulley/ProQuests-Documentation/wiki/Actions)>]** - A list of actions to be executed for a player who was kicked from a quest
+
+**cancel_actions: [<[action](https://github.com/JCulley/ProQuests-Documentation/wiki/Actions)>]** - A list of actions to be executed upon canceling the quest
+
+**complete_actions: [<[action](https://github.com/JCulley/ProQuests-Documentation/wiki/Actions)>]** - A list of actions to be executed upon completion of the quest
 
 ***
 
