@@ -57,4 +57,4 @@ _[Title] {title};{subtitle}_ = '[Title] &4You did it!;&4Congrats'
 
 **Have a 25% chance to give a player 64 diamonds**
 
-_[Chance=<percentage>][GiveItem] {material};{amount}_ = '[Chance=25][GiveItem] DIAMOND;64'
+_[Chance=\<percentage\>][GiveItem] {material};{amount}_ = '[Chance=25][GiveItem] DIAMOND;64'
