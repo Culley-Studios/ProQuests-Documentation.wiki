@@ -1,3 +1,8 @@
+These are all of the quests which require additional dependencies to be implemented. There are plenty of built in quests which are built into ProQuests natively referred to as "internal quests". [Click here if you want to view the internal quests](https://github.com/JCulley/ProQuests-Documentation/wiki/Internal-Quest-Type).
+
+***
+
+
 ### [ASkyblock](https://www.spigotmc.org/resources/askyblock.1220/)
 
 ***
