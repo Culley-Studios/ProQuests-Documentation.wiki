@@ -80,7 +80,7 @@ ProQuests is a unique plugin designed to give players objectives and reward them
 
   **name: \<string\>** - The name of the item
 
-  **effects: []** - Specific potion effects of the item (Format: <PotionType>;<Amplifier>;<Duration>
+  **effects: []** - Specific potion effects of the item (Format: \<PotionType\>;\<Amplifier\>;\<Duration\>)
 
   **lore: []** - The lore of the item
 
