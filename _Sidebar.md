@@ -2,7 +2,7 @@
 
 ### **General**
 * [Commands & Permissions](https://github.com/JCulley/ProQuests-Documentaion/wiki/Commands-And-Permissions)
-* [In-Game Creator](https://github.com/JCulley/ProQuests-Documentaion/wiki/Commands-And-Permissions)
+* [In-Game Creator](https://github.com/JCulley/ProQuests-Documentation/wiki/In-Game-Creator)
 
 ### **Configuration**
 * [Actions](https://github.com/JCulley/ProQuests-Documentaion/wiki/Actions)
