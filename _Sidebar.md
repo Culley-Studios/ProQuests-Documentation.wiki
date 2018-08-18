@@ -30,11 +30,6 @@
 * [PlaceholderAPI](https://github.com/JCulley/ProQuests-Documentaion/wiki/PlaceholderAPI)
 * [MVdW Placeholders](https://github.com/JCulley/ProQuests-Documentaion/wiki/MVdW-Placeholders)
 
-### **Issue Guidelines**
-* [Errors Guidelines](https://github.com/JCulley/ProQuests-Documentaion/wiki/Error-Guidelines)
-* [Suggestion Guidelines](https://github.com/JCulley/ProQuests-Documentaion/wiki/Suggestion-Guidelines)
-* [Configuration Assistance](https://github.com/JCulley/ProQuests-Documentaion/wiki/Configuration-Assistance-Guidelines)
-
 ### **Developers**
 * [API](https://github.com/JCulley/ProQuests-Documentaion/wiki)
 * [Events](https://github.com/JCulley/ProQuests-Documentaion/wiki)
