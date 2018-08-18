@@ -1,7 +1,3 @@
 ![](https://imgur.com/LjKIPuz.png)
 
-# Issue Guidelines
-If you are looking to open an issue there are specific guidelines you must follow when doing so. Click on the respected link for the specific guidelines to be followed for your issue. Your issue may be closed without any notice or response if you do not follow these guidelines.
-* [**Error Guidelines**](https://github.com/JCulley/ProQuests-Documentaion/wiki/Error-Guidelines)
-* [**Suggestion Guidelines**](https://github.com/JCulley/ProQuests-Documentaion/wiki/Suggestion-Guidelines)
-* [**Configuration Assistance Guidelines**](https://github.com/JCulley/ProQuests-Documentaion/wiki/Configuration-Assistance-Guidelines)
+ProQuests is a new way to reward players and to give them an objective to increase retention while enhancing the experience for all players. Whether it be for a prison, factions, skyblock, or any other server type there are quests that suit the need of almost any server. These quests will have players wanting more and the best part is, its completely customizable by you!
