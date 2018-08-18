@@ -31,6 +31,7 @@ An important thing to note is that if you have "op_global_perms" set to true in 
 * **/proquests update week** - proquests.update.week
 * **/proquests update month** - proquests.update.month
 * **/proquests reset all** - proquests.reset.all _**(console only)**_
+* **/proquests github {error/feature} {title}** - proquests.github
 * **/proquests menu create {identifier}** - proquests.menu.create
 * **/proquests menu delete {identifier}** - proquests.menu.delete
 * **/proquests menu edit {identifier}** - proquests.menu.edit
