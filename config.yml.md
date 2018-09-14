@@ -66,7 +66,7 @@ The generalized quest settings which are more player specific relating to the st
       allow_op: true
       obtain_command: qfinish
 
-* **max_active** - An integer value defining the max amount of quests that the player can have active at a single time. To override this value for a specific player you can give them the following permission (proquests.active.{amount}) replacing the amount with the max amount you want the player to have the ability to have active at a time.
+* **max_active** - An integer value defining the max amount of quests that the player can have active at a single time. To override this value for a specific player you can give them the following permission (proquests.active.{amount}) replacing the amount with the max amount you want the player to have the ability to have active at a time (the active permission only increases the maximum active providing a permission with a smaller value will be overridden by the max active defined in the config.yml).
 * **invite_timeout** - The duration in seconds before a quest invite request will no longer be valid. If this time duration passes a player can always be re-invited.
 * **allow_creative** - Whether or not you want to allow players to start a quest in creative mode. If set to true, you will not be able to start/join quests in this game mode.
 * **allow_op** - Whether or not you want to allow players to start a quest while an operator. If set to true, you will not be able to start/join quests.
