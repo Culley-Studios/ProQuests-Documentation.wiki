@@ -49,7 +49,7 @@ An important thing to note is that if you have "op_global_perms" set to true in 
 * **/proquests player totalquest {player} set {identifier} {amount}** - proquests.totalquest.set
 
 # Other Permissions
-* **proquests.active.{amount}** - The amount of quests a player can have active
+* **proquests.active.{amount}** - The amount of quests a player can have active (this permission can only be used to increase the maximum active for a player. Smaller values will be overridden by the max active defined in the config.yml)
 * **proquests.tab.complete** - Allows tab completion of commands
 * **proquests.quest.autostart** - Allows for auto starting quests on login
 * **proquests.quest.autostart.{identifier}** - The specific quest it will attempt to auto start
