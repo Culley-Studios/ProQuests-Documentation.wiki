@@ -65,10 +65,10 @@ These placeholders can be used throughout the plugin. Some of which are limited 
 * **%quest_complete_actions%** - comma separated complete actions
 * **%quest_total%** - total required to complete the quest*
 * **%quest_total_formatted%** - total required to complete the quest formatted*
-* **%quest_total_<identifier>%** - specific total of a required factor*
+* **%quest_total_\<identifier\>%** - specific total of a required factor*
 * **%quest_progress%** - current progress in the quest*
 * **%quest_progress_formatted%** - current progress in the quest formatted*
-* **%quest_progress_<identifier>%** - specific progress of a required factor*
+* **%quest_progress_\<identifier\>%** - specific progress of a required factor*
 * **%quest_progress_bar%** - a progress bar of your quest completion*
 
 ## Other Placeholders:
