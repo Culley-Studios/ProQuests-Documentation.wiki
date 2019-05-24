@@ -10,6 +10,8 @@ ProQuests is a unique plugin designed to give players objectives and reward them
 
 **author: \<uuid string\>** - The UUID of the player who created the quest (pre-populated if created in-game)
 
+**auto_start: \<true/false\>** - Whether or not the quest can be auto started
+
 **repeatable: \<true/false\>** - Whether or not players can repeat the quest
 
 **cancelable: \<true/false\>** - Whether or not players can cancel the quest
