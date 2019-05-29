@@ -61,4 +61,4 @@ _[Chance=\<percentage\>][GiveItem] {material};{amount}_ = '[Chance=25][GiveItem]
 
 **Display the players current progress of a numeric quest using an action bar ([List of all current placeholders](https://github.com/JCulley/ProQuests-Documentation/wiki/Placeholders))**
 
-_[ActionBar] {message}_ = '[ActionBar] &bCurrent prrogress: &7(%quest_progress_formatted%/%quest_total_formatted%)'
+_[ActionBar] {message}_ = '[ActionBar] &bCurrent progress: &7(%quest_progress_formatted%/%quest_total_formatted%)'
