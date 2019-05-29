@@ -59,6 +59,6 @@ _[Title] {title};{subtitle}_ = '[Title] &4You did it!;&4Congrats'
 
 _[Chance=\<percentage\>][GiveItem] {material};{amount}_ = '[Chance=25][GiveItem] DIAMOND;64'
 
-**Display the players current progress of a numeric quest using an action bar ([List of all current placeholders](https://github.com/JCulley/ProQuests-Documentation/wiki/Placeholders))**
+**Display the players current progress of a numeric quest using an action bar ([All current placeholders](https://github.com/JCulley/ProQuests-Documentation/wiki/Placeholders))**
 
 _[ActionBar] {message}_ = '[ActionBar] &bCurrent progress: &7(%quest_progress_formatted%/%quest_total_formatted%)'
