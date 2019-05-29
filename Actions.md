@@ -3,7 +3,7 @@
 Actions are functions that can be run after certain conditions are met, they can be commands, items, sounds, etc. There is an extensive list of actions that can be performed.
 
 ## Actions
-* **[Chance=<percentage>] [{action}]** - Chance out of 100% that this action will be performed
+* **[Chance={percentage}] [{action}]** - Chance out of 100% that this action will be performed
 * **[Delay={time}] [{action}]** - Delays the action to be performed after the delay period in seconds
 * **[SyncTask][{action}]** - Performs the action in sync with the server tick
 * **[PlayerCommand] {command}** - Executes the command as a player
