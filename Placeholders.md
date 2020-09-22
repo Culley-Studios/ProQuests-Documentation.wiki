@@ -19,6 +19,7 @@ These placeholders can be used throughout the plugin. Some of which are limited 
 * **%total_active_quests%** - players active quest total
 * **%total_completed_quests%** - players completed quests total
 * **%active_quests%** - comma separated active quests
+* **%max_active_quests%** - players maxed allowed quest total
 * **%completed_quests%** - comma separated active quests
 
 ## Quest Placeholders:
