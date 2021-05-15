@@ -1,1 +1,1 @@
-Internal quest typees can be found on our website https://culleystudios.com/docs/spigot-plugins/proquests/quest/internal-types
+Internal quest types can be found on our website https://culleystudios.com/docs/spigot-plugins/proquests/quest/internal-types
